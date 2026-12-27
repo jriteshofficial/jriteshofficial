@@ -1,59 +1,77 @@
 <div align="center">
 
-# NEXUS // RITESH SHARMA
+# RITESH SHARMA
 
-### Cybersecurity Student · Aspiring Security Analyst
+### CYBERSECURITY STUDENT · ASPIRING SECURITY ANALYST
 
-**Designed for Curiosity. Built for Security.**
+**Observe carefully. Investigate responsibly. Help make systems safer.**
 
-[Portfolio](https://github.com/jriteshofficial) · [GitHub](https://github.com/jriteshofficial) · [LinkedIn](https://www.linkedin.com/in/jriteshofficial/) · [Email](mailto:theritesh45@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/jriteshofficial/) · [Email](mailto:theritesh45@gmail.com) · [GitHub](https://github.com/jriteshofficial)
+
+![Profile views](https://profile-counter.glitch.me/jriteshofficial/count.svg)
 
 </div>
 
 ---
 
-## Profile
+## ABOUT ME
 
-I’m a cybersecurity student drawn to the moments where careful observation turns into a clear response.
+I’m pursuing a **Bachelor in Information Technology** with a **minor in Computer Security and Forensics** at La Roche University. I’m building my foundation in cybersecurity through coursework, hands-on learning, and my earlier experience supporting digital operations and users.
 
-My interests span security operations, network defense, ethical hacking, and digital forensics. I’m building a practical foundation through coursework and focused learning, with an eye toward how systems behave and how teams can protect them.
+I’m especially interested in how defenders turn signals into useful context: what happened, what matters, and what to do next. My approach is grounded in curiosity, careful documentation, and responsible practice.
 
-Before focusing on cybersecurity, I worked in digital operations supporting internal systems, user accounts, publishing platforms, and technical issue resolution. That experience gave me a service-minded foundation in troubleshooting and operational reliability.
+## CURRENT FOCUS
 
-## Education
+- Security operations and incident response
+- Network traffic analysis and network defense
+- Digital forensics and evidence handling
+- Ethical hacking in authorized learning environments
+- Linux, systems administration, and cloud security fundamentals
 
-- **La Roche University** — Bachelor in Information Technology, minor in Computer Security and Forensics
-- **Community College of Allegheny County** — Associate of Science in Cybersecurity + IT Support Specialist
+## TOOLBOX
 
-## Technical interests
+<p align="center">
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Nmap-2D6A4F?style=for-the-badge&logo=linux&logoColor=white" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" alt="Splunk" />
+  <img src="https://img.shields.io/badge/Snort-C62828?style=for-the-badge&logo=snort&logoColor=white" alt="Snort" />
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/Linux-222222?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
+  <img src="https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Active Directory" />
+  <img src="https://img.shields.io/badge/MITRE_ATT%26CK-4B5563?style=for-the-badge&logo=target&logoColor=white" alt="MITRE ATT&CK" />
+</p>
 
-| Area | Tools and topics |
-| --- | --- |
-| Network security | Wireshark, Nmap, network analysis |
-| Security operations | Splunk, Snort, Security Onion, incident response |
-| Ethical hacking | Burp Suite, PortSwigger, Linux |
-| Digital forensics | Evidence handling, investigation, documentation |
-| Systems and administration | Linux, Active Directory, IT support |
-| Frameworks and environments | MITRE ATT&CK, cloud security |
+*These are areas I’m learning and exploring, not proficiency ratings.*
 
-These are areas of interest and learning, not proficiency scores.
-
-## Learning achievements
+## LEARNING MILESTONES
 
 - TestOut CyberDefense Pro
 - Cisco Ethical Hacking
-- CompTIA Network+ N10-009 learning pathway *(not a completed certification)*
+- CompTIA Network+ N10-009 learning pathway *(in progress; not a completed certification)*
 
-## Featured repository
+## EDUCATION
 
-- [Futurstic-Blog-Page](https://github.com/jriteshofficial/Futurstic-Blog-Page)
+| School | Program |
+| --- | --- |
+| **La Roche University** | Bachelor in Information Technology · Minor in Computer Security and Forensics |
+| **Community College of Allegheny County** | Associate of Science in Cybersecurity · IT Support Specialist |
 
-## Current learning focus
+## FEATURED WORK
 
-SOC workflows, network traffic analysis, incident response, digital forensics, and cloud security.
+- [Futurstic-Blog-Page](https://github.com/jriteshofficial/Futurstic-Blog-Page) — a web project in my public repositories
 
-## Connect
+## A NOTE I WORK BY
 
-- [GitHub](https://github.com/jriteshofficial)
-- [LinkedIn](https://www.linkedin.com/in/jriteshofficial/)
-- [theritesh45@gmail.com](mailto:theritesh45@gmail.com)
+> Good security work starts with asking better questions, keeping evidence in context, and explaining what you found clearly.
+
+## FIND ME
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jriteshofficial/)
+[![Email](https://img.shields.io/badge/Email-Say_hello-555555?style=flat-square&logo=gmail&logoColor=white)](mailto:theritesh45@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jriteshofficial)
+
+<div align="center">
+
+LEARN · INVESTIGATE · DOCUMENT · IMPROVE
+
+</div>
