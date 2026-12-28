@@ -45,7 +45,6 @@ I’m especially interested in how defenders turn signals into useful context: w
 
 - TestOut CyberDefense Pro
 - Cisco Ethical Hacking
-- CompTIA Network+ N10-009 learning pathway *(in progress; not a completed certification)*
 
 ## EDUCATION
 
