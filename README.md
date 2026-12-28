@@ -6,7 +6,7 @@
 
 **Observe carefully. Investigate responsibly. Help make systems safer.**
 
-[LinkedIn](https://www.linkedin.com/in/jriteshofficial/) · [Email](mailto:theritesh45@gmail.com) · [GitHub](https://github.com/jriteshofficial)
+[LinkedIn](https://www.linkedin.com/in/jriteshofficial/) · [GitHub](https://github.com/jriteshofficial)
 
 </div>
 
