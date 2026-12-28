@@ -8,8 +8,6 @@
 
 [LinkedIn](https://www.linkedin.com/in/jriteshofficial/) · [Email](mailto:theritesh45@gmail.com) · [GitHub](https://github.com/jriteshofficial)
 
-![Profile views](https://profile-counter.glitch.me/jriteshofficial/count.svg)
-
 </div>
 
 ---
@@ -56,9 +54,7 @@ I’m especially interested in how defenders turn signals into useful context: w
 | **La Roche University** | Bachelor in Information Technology · Minor in Computer Security and Forensics |
 | **Community College of Allegheny County** | Associate of Science in Cybersecurity · IT Support Specialist |
 
-## FEATURED WORK
 
-- [Futurstic-Blog-Page](https://github.com/jriteshofficial/Futurstic-Blog-Page) — a web project in my public repositories
 
 ## A NOTE I WORK BY
 
@@ -67,7 +63,6 @@ I’m especially interested in how defenders turn signals into useful context: w
 ## FIND ME
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jriteshofficial/)
-[![Email](https://img.shields.io/badge/Email-Say_hello-555555?style=flat-square&logo=gmail&logoColor=white)](mailto:theritesh45@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jriteshofficial)
 
 <div align="center">
